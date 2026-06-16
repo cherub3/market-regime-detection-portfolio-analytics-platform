@@ -1,0 +1,4 @@
+regime_hmm,Bull,Bear,Neutral
+Bull,0.9847,0.0,0.0153
+Bear,0.0,0.9759,0.0241
+Neutral,0.0123,0.0043,0.9834

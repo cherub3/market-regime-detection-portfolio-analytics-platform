@@ -1,0 +1,108 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# =========================
+
+# Virtual Environments
+
+# =========================
+
+venv/
+venv312/
+.venv/
+.venv312/
+env/
+ENV/
+
+# =========================
+
+# Jupyter
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# IDE
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# Claude Code
+
+# =========================
+
+.claude/
+
+# =========================
+
+# OS Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+outputs/logs/
+
+# =========================
+
+# Streamlit Secrets
+
+# =========================
+
+.streamlit/secrets.toml
+
+# =========================
+
+# Build / Cache
+
+# =========================
+
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# =========================
+
+# Temporary Files
+
+# =========================
+
+*.tmp
+*.temp
+
+# =========================
+
+# Optional Large Artifacts
+
+# Uncomment if you don't
+
+# want notebook outputs
+
+# =========================
+
+# outputs/*.csv
+
+# outputs/*.txt

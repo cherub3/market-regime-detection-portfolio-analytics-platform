@@ -1,0 +1,14 @@
+Metric,Value
+As Of Date,2026-06-15
+Current Regime,Neutral
+Regime Duration (days),7
+Forecast Next-Day Regime,Neutral
+Forecast Confidence,98.2%
+Transition Risk (model-implied),1.8%
+Top Sector (current regime),Energy (Sharpe 1.04)
+Weakest Sector (current regime),Healthcare (Sharpe 0.36)
+Most Resilient Asset (Bear),GLD
+Highest-Risk Asset (Bear),IWM
+Highest-Severity Open Risks,"3 (MRG-002, MRG-004 = High)"
+Champion Model,XGBoost
+Champion vs. Persistence Baseline,Statistically identical (see Section 7)

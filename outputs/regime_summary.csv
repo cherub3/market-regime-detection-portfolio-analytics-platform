@@ -1,0 +1,4 @@
+Regime,spy_ret_1d,vol_21d,yield_curve_slope,spy_ret_63d,drawdown,vix,Annualized Return (from daily mean),Days,Number of Episodes,Avg Duration (days),Median Duration (days),Shortest (days),Longest (days)
+Bull,0.0008,0.0891,0.8342,0.0596,-0.0086,14.5601,0.2349,1180,18,94.0,44.5,12,556
+Bear,-0.0004,0.3536,0.3177,-0.0681,-0.1309,31.2284,-0.1059,249,6,60.3,60.5,30,94
+Neutral,0.0006,0.1626,0.1702,0.032,-0.0544,19.4049,0.1517,1388,24,83.7,45.0,11,821

@@ -1,0 +1,74 @@
+/* ---------------------------------------------------------------------
+   Market Regime Detection & Portfolio Analytics Platform
+   Styling foundation: KPI cards, regime/severity badges, layout helpers.
+   No visual polish beyond a clean, professional baseline.
+--------------------------------------------------------------------- */
+
+/* KPI cards */
+.kpi-card {
+    border: 1px solid #2c3e50;
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    background-color: rgba(31, 56, 100, 0.04);
+}
+
+.kpi-card .kpi-label {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+
+.kpi-card .kpi-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1f3864;
+}
+
+/* Regime badges */
+.regime-badge {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #ffffff;
+}
+
+.regime-badge-bull { background-color: #2ca02c; }
+.regime-badge-bear { background-color: #d62728; }
+.regime-badge-neutral { background-color: #7f7f7f; }
+
+/* Severity badges */
+.severity-badge {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #ffffff;
+}
+
+.severity-high { background-color: #d62728; }
+.severity-medium-high { background-color: #ff7f0e; }
+.severity-medium { background-color: #f0ad4e; }
+.severity-low-medium { background-color: #8db600; }
+.severity-low { background-color: #2ca02c; }
+
+/* Layout helpers */
+.section-divider {
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.page-subtitle {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.source-caption {
+    color: #9ca3af;
+    font-size: 0.75rem;
+    font-style: italic;
+}

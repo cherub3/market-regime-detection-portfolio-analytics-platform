@@ -1,0 +1,82 @@
+RESEARCH ANALYST BRIEFING
+Market Regime Detection & Portfolio Analytics Platform
+As of 2026-06-15
+
+REGIME CLASSIFICATION SUMMARY (Notebook 02)
+2817 trading days classified into 3 regimes via HMM.
+Bull: 1180 days (41.9%),
+  18 episodes, avg duration
+  94.0d.
+Bear: 249 days (8.8%),
+  6 episodes, avg duration
+  60.3d.
+Neutral: 1388 days (49.3%),
+  24 episodes, avg duration
+  83.7d.
+
+Transition matrix diagonal (persistence probabilities):
+             Bear  Neutral   Bull
+regime_hmm                       
+Bear       0.9759   0.0241 0.0000
+Neutral    0.0043   0.9834 0.0123
+Bull       0.0000   0.0153 0.9847
+All three regimes show >97.5% next-step persistence -- regimes are highly
+"sticky" by construction.
+
+SECTOR FINDINGS (Notebook 04)
+Bull leadership: Technology (Rank 1,
+  Sharpe 2.88),
+  Consumer Discretionary (Rank 2),
+  Financials (Rank 3).
+Bear leadership (relative, not absolute): Technology
+  is the only sector with near-zero/positive Sharpe (0.17)
+  in Bear regimes; all others negative.
+Bear laggards: Energy and
+  Financials show the deepest Bear-regime
+  drawdowns (-59.9% and
+  -51.6%).
+NOTE: this contradicts the traditional "rotate to Financials/Energy as value
+defensives" narrative for this sample -- the data instead shows Technology as
+the relative Bear-regime leader.
+
+Cross-regime resilience ranking (Notebook 04):
+                        Resilience Score  Regime Sensitivity (Range)
+Sector                                                              
+Consumer Staples                  0.8889                      0.3289
+Healthcare                        0.8111                      0.2370
+Technology                        0.7041                      0.3020
+Consumer Discretionary            0.6586                      0.3375
+Financials                        0.5426                      0.5704
+Energy                            0.2222                      0.6415
+
+FORECASTING FINDINGS (Notebook 05)
+Champion model: XGBoost. Test accuracy 0.9772,
+macro F1 0.9714. IDENTICAL to Logistic
+Regression and Naive Persistence baselines -- see Notebook 05/06 for full analysis.
+Error analysis: 12 of 527 test-set errors (2.3%), concentrated at regime
+transition points.
+
+EXPLAINABILITY FINDINGS (Notebook 06)
+Top SHAP drivers overall:
+                     Overall
+Feature                     
+prev_regime_Neutral   0.5926
+prev_regime_Bull      0.4727
+yield_curve_slope     0.3681
+prev_regime_Bear      0.3493
+vol_21d               0.3265
+drawdown              0.2993
+vix                   0.2440
+bear_share_21d        0.1774
+Persistence-type features account for ~47% of total SHAP
+importance; macro features ~20%; volatility/drawdown ~21%.
+Direction of influence for vol/VIX/yield-curve features is economically
+consistent (see Notebook 06 Section 5-6 SHAP summary plots).
+
+OPEN RESEARCH QUESTIONS
+- Can leading (non-persistence) indicators be identified that improve on the
+  persistence baseline specifically at transition points (the model's weakest
+  area)?
+- Does the Technology sector's apparent Bear-regime resilience hold across a
+  longer/different sample, or is it specific to this dataset's two Bear
+  episodes?

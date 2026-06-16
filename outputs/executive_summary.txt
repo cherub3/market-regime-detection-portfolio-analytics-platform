@@ -1,0 +1,54 @@
+FINAL EXECUTIVE SUMMARY
+Market Regime Detection & Portfolio Analytics Platform
+As of 2026-06-15
+
+CURRENT MARKET STATE
+The platform classifies the current environment as a Neutral regime
+(day 7, vs. a 84-day
+historical average), with VIX at 16.1 -- in line with this regime's
+historical norm of 19.4.
+
+FORECAST OUTLOOK
+The model forecasts continuation (Neutral, confidence
+98.2%), consistent with a 1.7%
+model-implied transition probability. No divergence signal is present.
+
+KEY RISKS
+- Structural: the forecasting model is a persistence indicator and is least
+  reliable at the start of new regimes (High severity, MRG-004).
+- Concentration: model behavior depends heavily on persistence-type features
+  (~47% of SHAP importance), coupling its reliability to the
+  upstream regime classification (High severity, MRG-002).
+- Portfolio: Bear regimes produce a -0.09
+  Sharpe ratio and -21.3% max drawdown
+  for the reference portfolio, with IWM and
+  Energy (sector) as the largest contributors.
+
+KEY OPPORTUNITIES
+- GLD as a Bear-regime diversifier (data-confirmed, Notebook 03).
+- Energy as the current-regime
+  sector leader; Consumer Staples for cross-regime consistency.
+  (Caveat: Energy is also the
+  most regime-sensitive sector overall -- its current strength is regime-dependent.)
+
+MODEL CONFIDENCE
+The champion model (XGBoost) is well-explained (SHAP, Notebook 06),
+not overfit, and economically sensible in its logic -- but provides no accuracy
+improvement over a naive persistence baseline. Use as a calibrated persistence
+probability, not an independent predictor.
+
+GOVERNANCE CONSIDERATIONS
+7 documented model risks (model_risk_register.csv), 2 High severity, both
+linked to the persistence-dominance finding. No blocking issues; all risks are
+mitigated through transparent framing, monitoring, and a defined retraining
+cadence (Notebook 06 Section 12).
+
+FUTURE MONITORING PRIORITIES
+1. Forecast confidence trend -- watch for sustained declines below the ~97%
+   historical average.
+2. Regime duration vs. historical average -- the current Neutral regime
+   is at 7 of 84
+   typical days.
+3. IWM and Energy exposure, given their
+   outsized Bear-regime risk contribution.
+4. Scheduled model retraining and re-validation per Notebook 06 governance plan.

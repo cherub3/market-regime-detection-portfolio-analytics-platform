@@ -1,0 +1,12 @@
+Ticker,Annualized Return,Annualized Volatility,Return/Risk Ratio,Group,Name
+SPY,0.1571,0.1766,0.8898,Core Asset,SPY
+QQQ,0.2269,0.2191,1.0352,Core Asset,QQQ
+IWM,0.1245,0.2246,0.5544,Core Asset,IWM
+GLD,0.1296,0.1601,0.8098,Core Asset,GLD
+TLT,0.0039,0.1486,0.0263,Core Asset,TLT
+XLK,0.2652,0.239,1.1099,Sector,Technology
+XLF,0.1365,0.2173,0.628,Sector,Financials
+XLE,0.1173,0.292,0.4018,Sector,Energy
+XLV,0.1055,0.1675,0.6302,Sector,Health Care
+XLP,0.0905,0.1458,0.6208,Sector,Consumer Staples
+XLY,0.1488,0.2144,0.6938,Sector,Consumer Discretionary
